@@ -41,3 +41,7 @@ När du är klar ska du köra en analys av din sida:
 • Mål för godkänt: Du måste nå 100 poäng i både Accessibility och SEO. Om
 roboten klagar på något (t.ex. för små klickytor eller dålig färgkontrast), måste du
 åtgärda det i din CSS och köra om testet.
+
+
+<img width="1917" height="1016" alt="image" src="https://github.com/user-attachments/assets/67beaecb-f5c2-49d0-b20e-4f0afdf30dcb" />
+
