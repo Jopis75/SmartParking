@@ -23,8 +23,7 @@ Gör sidan sökbar för Google genom att konfigurera <head>-sektionen:
 tidigt.
 • Lägg till en <meta name="description"> på ca 150 tecken som sammanfattar
 applikationen.
-• Se till att sidan har en logisk rubrikhierarki (gå från <h1> till <h2>, hoppa aldrig
-över en nivå).
+• Se till att sidan har en logisk rubrikhierarki (hoppa aldrig över en nivå).
 3. Tillgänglighet & Interaktivitet (WCAG & ARIA)
 Sidan måste gå att använda för alla, inklusive bilister med motoriska nedsättningar eller
 synskadade som använder skärmläsare:
