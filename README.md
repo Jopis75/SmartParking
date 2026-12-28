@@ -39,9 +39,9 @@ använder Tab-tangenten.
 skärmläsaren inte läser upp råa symboltecken.
 4. Godkänt-kriterium: Lighthouse Audit
 När du är klar ska du köra en analys av din sida:
-1. Öppna Google Chrome DevTools (F12) och gå till fliken Lighthouse.
-2. Välj kategorierna Accessibility och SEO (välj Desktop).
-3. Klicka på Analyze page load.
-4. Mål för godkänt: Du måste nå 100 poäng i både Accessibility och SEO. Om
+• Öppna Google Chrome DevTools (F12) och gå till fliken Lighthouse.
+• Välj kategorierna Accessibility och SEO (välj Desktop).
+• Klicka på Analyze page load.
+• Mål för godkänt: Du måste nå 100 poäng i både Accessibility och SEO. Om
 roboten klagar på något (t.ex. för små klickytor eller dålig färgkontrast), måste du
 åtgärda det i din CSS och köra om testet.
