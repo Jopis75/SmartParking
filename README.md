@@ -1,13 +1,9 @@
 Övning 3: Det digitala parkeringsgaraget
 Frontend-utveckling (HTML5, CSS3, WCAG & SEO)
 📋Introduktion & Bakgrund
-Du har fått i uppdrag av kunden SmartParking AB att bygga klart deras digitala live-karta
-för ett parkeringsgarage. En tidigare utvecklare har påbörjat arbetet men har missat allt
-vad struktur, SEO och tillgänglighet heter. Sidan består just nu bara av anonyma div-
-boxar, saknar metadata och är helt omöjlig att navigera för en person som inte
-använder datormus.
-Din uppgift är att städa upp källkoden så att den uppfyller moderna branschstandarder
-för Semantik, SEO, WCAG och ARIA.
+Du har fått i uppdrag av kunden SmartParking AB att bygga klart deras digitala live-karta för ett parkeringsgarage. En tidigare utvecklare har påbörjat arbetet men har missat allt vad struktur, SEO och tillgänglighet heter. Sidan består just nu bara av anonyma div-boxar, saknar metadata och är helt omöjlig att navigera för en person som inte använder datormus.
+Din uppgift är att städa upp källkoden så att den uppfyller moderna branschstandarder för Semantik, SEO, WCAG och ARIA.
+
 Din uppgift (Kravspecifikation)
 1. Källkods-städning (Semantisk HTML5)
 Kopiera "fulkoden" längst ner i detta dokument. Byt ut alla osäkra och anonyma <div>-
