@@ -92,6 +92,7 @@ body {
 /* Denna klass stylar rutorna (oavsett om det är en div eller en button) */
 .spot {
     background-color: #334155;
+    color: #f8fafc;
     width: 9.5rem;
     height: 6.5rem;
     cursor: pointer;
@@ -109,6 +110,8 @@ body {
 /* ==========================================================================
    5. TILLGÄNGLIGHET (FOKUS)
    ========================================================================== */
-/* LEDTRÅD TILL ELEVERNA: Här saknas något kritiskt! 
-   När man tabbar med tangentbordet syns det inte var man är. 
-   De måste lägga till och styla :focus-visible här. */
+.spot:focus-visible {
+    outline: 5px solid #facc15;
+    outline-offset: 5px;
+    box-shadow: 0 0 0 9px #111827;
+}
